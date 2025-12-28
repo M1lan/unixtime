@@ -1,0 +1,21 @@
+* unixtime
+
+Prints the current Unix time (seconds since 1970-01-01 UTC) and exits.
+
+** Build
+
+#+begin_src sh
+make
+#+end_src
+
+** Run
+
+#+begin_src sh
+./unixtime
+#+end_src
+
+** Clean
+
+#+begin_src sh
+make clean
+#+end_src
